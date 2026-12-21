@@ -1,0 +1,108 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Apple Liquid Glass Light Mode Tokens -->
+    <Color x:Key="WindowBgColor">#EBF3F5FA</Color>
+    <Color x:Key="SurfaceColor">#CCFFFFFF</Color>
+    <Color x:Key="SurfaceHoverColor">#EBF8FAFF</Color>
+    <Color x:Key="SurfacePressedColor">#DCE9EEF8</Color>
+    <Color x:Key="InputBgColor">#D8FFFFFF</Color>
+    <Color x:Key="SegmentTrackColor">#2278859A</Color>
+    <Color x:Key="SegmentThumbColor">#F4FFFFFF</Color>
+    <Color x:Key="BorderHairlineColor">#2446536A</Color>
+    <Color x:Key="BorderStrongColor">#383B4860</Color>
+    <Color x:Key="PopoverBgColor">#F2F8FAFF</Color>
+
+    <Color x:Key="TextPrimaryColor">#1A1C22</Color>
+    <Color x:Key="TextSecondaryColor">#596070</Color>
+    <Color x:Key="TextTertiaryColor">#868D9C</Color>
+
+    <Color x:Key="AccentColor">#007AFF</Color>
+    <Color x:Key="AccentHoverColor">#0066D6</Color>
+    <Color x:Key="AccentSoftColor">#1B007AFF</Color>
+
+    <Color x:Key="PinColor">#FF9500</Color>
+    <Color x:Key="PinSoftColor">#1DFF9500</Color>
+    <Color x:Key="SuccessColor">#28C840</Color>
+    <Color x:Key="SuccessSoftColor">#1A28C840</Color>
+    <Color x:Key="DangerColor">#FF3B30</Color>
+    <Color x:Key="DangerSoftColor">#18FF3B30</Color>
+
+    <Color x:Key="ToastBgColor">#EB1C1E24</Color>
+    <Color x:Key="ToastTextColor">#F5F7FA</Color>
+    <Color x:Key="ToastAccentColor">#5AC8FA</Color>
+    <Color x:Key="ScrollThumbColor">#35000000</Color>
+    <Color x:Key="ScrollThumbHoverColor">#5A000000</Color>
+
+    <!-- Frosted Liquid Glass Gradients (tuned for Win11 real GPU Acrylic backdrop) -->
+    <LinearGradientBrush x:Key="WindowBgBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#DDF7FAFF" Offset="0"/>
+        <GradientStop Color="#D2F0F5FC" Offset="0.5"/>
+        <GradientStop Color="#D6ECF2FA" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="GlassRimBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#E6FFFFFF" Offset="0"/>
+        <GradientStop Color="#66FFFFFF" Offset="0.35"/>
+        <GradientStop Color="#20405070" Offset="0.78"/>
+        <GradientStop Color="#38405070" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="GlassSheenBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#B8FFFFFF" Offset="0"/>
+        <GradientStop Color="#00FFFFFF" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="GlassAmbientBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#20FFFFFF" Offset="0"/>
+        <GradientStop Color="#0E5AC8FA" Offset="0.45"/>
+        <GradientStop Color="#0D007AFF" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="CardRimBrush" StartPoint="0,0" EndPoint="0,1">
+        <GradientStop Color="#CCFFFFFF" Offset="0"/>
+        <GradientStop Color="#20455570" Offset="1"/>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="SurfaceBrush" Color="{StaticResource SurfaceColor}"/>
+    <SolidColorBrush x:Key="SurfaceHoverBrush" Color="{StaticResource SurfaceHoverColor}"/>
+    <SolidColorBrush x:Key="SurfacePressedBrush" Color="{StaticResource SurfacePressedColor}"/>
+    <SolidColorBrush x:Key="InputBgBrush" Color="{StaticResource InputBgColor}"/>
+    <SolidColorBrush x:Key="SegmentTrackBrush" Color="{StaticResource SegmentTrackColor}"/>
+    <SolidColorBrush x:Key="SegmentThumbBrush" Color="{StaticResource SegmentThumbColor}"/>
+    <SolidColorBrush x:Key="BorderHairlineBrush" Color="{StaticResource BorderHairlineColor}"/>
+    <SolidColorBrush x:Key="BorderStrongBrush" Color="{StaticResource BorderStrongColor}"/>
+    <SolidColorBrush x:Key="PopoverBgBrush" Color="{StaticResource PopoverBgColor}"/>
+    <SolidColorBrush x:Key="PopoverSolidBgBrush" Color="#FFFFFFFF"/>
+    <LinearGradientBrush x:Key="SettingsGlassBgBrush" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#F6FFFFFF" Offset="0"/>
+        <GradientStop Color="#F0F5F9FF" Offset="0.55"/>
+        <GradientStop Color="#F2EEF4FD" Offset="1"/>
+    </LinearGradientBrush>
+
+    <SolidColorBrush x:Key="TextPrimaryBrush" Color="{StaticResource TextPrimaryColor}"/>
+    <SolidColorBrush x:Key="TextSecondaryBrush" Color="{StaticResource TextSecondaryColor}"/>
+    <SolidColorBrush x:Key="TextTertiaryBrush" Color="{StaticResource TextTertiaryColor}"/>
+
+    <SolidColorBrush x:Key="AccentBrush" Color="{StaticResource AccentColor}"/>
+    <SolidColorBrush x:Key="AccentHoverBrush" Color="{StaticResource AccentHoverColor}"/>
+    <SolidColorBrush x:Key="AccentSoftBrush" Color="{StaticResource AccentSoftColor}"/>
+
+    <SolidColorBrush x:Key="PinBrush" Color="{StaticResource PinColor}"/>
+    <SolidColorBrush x:Key="PinSoftBrush" Color="{StaticResource PinSoftColor}"/>
+    <SolidColorBrush x:Key="SuccessBrush" Color="{StaticResource SuccessColor}"/>
+    <SolidColorBrush x:Key="SuccessSoftBrush" Color="{StaticResource SuccessSoftColor}"/>
+    <SolidColorBrush x:Key="DangerBrush" Color="{StaticResource DangerColor}"/>
+    <SolidColorBrush x:Key="DangerSoftBrush" Color="{StaticResource DangerSoftColor}"/>
+
+    <SolidColorBrush x:Key="ToastBgBrush" Color="{StaticResource ToastBgColor}"/>
+    <SolidColorBrush x:Key="ToastTextBrush" Color="{StaticResource ToastTextColor}"/>
+    <SolidColorBrush x:Key="ToastAccentBrush" Color="{StaticResource ToastAccentColor}"/>
+    <SolidColorBrush x:Key="ScrollThumbBrush" Color="{StaticResource ScrollThumbColor}"/>
+    <SolidColorBrush x:Key="ScrollThumbHoverBrush" Color="{StaticResource ScrollThumbHoverColor}"/>
+
+    <SolidColorBrush x:Key="ToolTipBgBrush" Color="#F41D222B"/>
+    <SolidColorBrush x:Key="ToolTipTextBrush" Color="#F5F7FA"/>
+    <SolidColorBrush x:Key="ToolTipBorderBrush" Color="#33FFFFFF"/>
+
+</ResourceDictionary>

@@ -1,0 +1,72 @@
+<Window x:Class="QuickPin.Views.ImagePreviewWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        WindowStyle="None"
+        AllowsTransparency="True"
+        Background="Transparent"
+        ResizeMode="NoResize"
+        WindowStartupLocation="CenterScreen"
+        ShowInTaskbar="False"
+        Topmost="True"
+        MaxWidth="960"
+        MaxHeight="720"
+        SizeToContent="WidthAndHeight"
+        PreviewKeyDown="Window_PreviewKeyDown">
+    <Border Margin="14"
+            CornerRadius="14"
+            Background="{DynamicResource WindowBgBrush}"
+            BorderBrush="{DynamicResource BorderStrongBrush}"
+            BorderThickness="1">
+        <Border.Effect>
+            <DropShadowEffect Color="Black" BlurRadius="24" ShadowDepth="6" Opacity="0.32"/>
+        </Border.Effect>
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="40"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0" Background="Transparent" MouseLeftButtonDown="Header_MouseLeftButtonDown">
+                <TextBlock x:Name="TitleText"
+                           Margin="14,0,90,0"
+                           VerticalAlignment="Center"
+                           Foreground="{DynamicResource TextPrimaryBrush}"
+                           FontFamily="{StaticResource AppleFontFamily}"
+                           FontSize="12.5"
+                           FontWeight="SemiBold"
+                           TextTrimming="CharacterEllipsis"/>
+
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Right" VerticalAlignment="Center" Margin="0,0,8,0">
+                    <Button Content="复制图片"
+                            Style="{StaticResource ApplePillButton}"
+                            Padding="10,3"
+                            Margin="0,0,6,0"
+                            Click="CopyButton_Click"/>
+                    <Button Style="{StaticResource AppleIconButton}"
+                            Click="CloseButton_Click"
+                            ToolTip="关闭 (Esc)">
+                        <Path Data="{StaticResource IconClose}"
+                              Stroke="{Binding Foreground, RelativeSource={RelativeSource AncestorType=Button}}"
+                              StrokeThickness="1.8"
+                              StrokeStartLineCap="Round"
+                              StrokeEndLineCap="Round"
+                              Stretch="Uniform"
+                              Width="11" Height="11"/>
+                    </Button>
+                </StackPanel>
+            </Grid>
+
+            <Border Grid.Row="1"
+                    Margin="10,0,10,10"
+                    CornerRadius="10"
+                    ClipToBounds="True"
+                    Background="{DynamicResource SurfaceBrush}">
+                <Image x:Name="PreviewImage"
+                       Stretch="Uniform"
+                       MaxWidth="900"
+                       MaxHeight="630"
+                       RenderOptions.BitmapScalingMode="HighQuality"/>
+            </Border>
+        </Grid>
+    </Border>
+</Window>

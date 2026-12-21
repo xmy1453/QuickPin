@@ -1,0 +1,52 @@
+# Build artifacts
+bin/
+obj/
+publish/
+publish_*/
+release_*/
+out/
+dist/
+artifacts/
+
+# IDE & tooling
+.vs/
+.vscode/
+.idea/
+.dotnet/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.nupkg
+*.snupkg
+*.pdb
+*.cache
+
+# Local runtime data & backups (prevent committing personal todos/clipboard)
+data/
+portable.flag
+clips_media/
+backups/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Secrets, logs & archives
+.env
+.env.*
+*.log
+*.tmp
+*.bak
+*.zip
+*.pfx
+*.key
+*.pem
+credentials.*
+secrets.*
+
+# OS metadata
+Thumbs.db
+Desktop.ini
+.DS_Store

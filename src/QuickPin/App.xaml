@@ -1,0 +1,26 @@
+<Application x:Class="QuickPin.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:helpers="clr-namespace:QuickPin.Helpers"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <ResourceDictionary>
+            <ResourceDictionary.MergedDictionaries>
+                <ResourceDictionary Source="Themes/Light.xaml"/>
+                <ResourceDictionary Source="Themes/Icons.xaml"/>
+                <ResourceDictionary Source="Themes/Controls.xaml"/>
+            </ResourceDictionary.MergedDictionaries>
+
+            <helpers:BoolToVisibilityConverter x:Key="BoolToVis"/>
+            <helpers:NullOrEmptyToVisibilityConverter x:Key="NullOrEmptyToVis"/>
+            <helpers:EnumEqualsConverter x:Key="EnumEquals"/>
+            <helpers:EnumEqualsToVisibilityConverter x:Key="EnumEqualsToVis"/>
+            <helpers:RelativeTimeConverter x:Key="RelativeTime"/>
+            <helpers:ZoomPercentConverter x:Key="ZoomPercent"/>
+            <helpers:ClipTypeBadgeConverter x:Key="ClipTypeBadge"/>
+            <helpers:MediaThumbnailConverter x:Key="MediaThumb"/>
+            <helpers:HexColorToBrushConverter x:Key="HexToBrush"/>
+            <helpers:InverseBoolConverter x:Key="InverseBool"/>
+        </ResourceDictionary>
+    </Application.Resources>
+</Application>
